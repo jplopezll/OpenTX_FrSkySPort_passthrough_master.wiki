@@ -34,7 +34,7 @@ You have to:
 1. Press EXIT + long press PAGE. You should now see the script screen running.
 
 # The lua telemetry script
-First, let me insist that you need OpenTX version 2.2 or above. The key function here is the new sportTelemetryPop(). Almost all passthrough data is passed to a queue only accessible with this function. Only GPS data is passed as a discoverable normal sensor with Id 800.
+First, let me insist that you need OpenTX version 2.2 or above. The key function here is the new `sportTelemetryPop()`. Almost all passthrough data is passed to a queue only accessible with this function. Only GPS data is passed as a discoverable normal sensor with Id 800.
 
 After several trials, I can tell you that you can query the queue only from the main loop. And make sure that you empty the queue before you go to process or draw data received. At first I was giving priority to drawing functions and this caused low attendance to the queue and a delay of almost 2 seconds from action on the flight controller to reaction on the screen.
 
