@@ -6,6 +6,8 @@ In this page I will show what I could see when connecting a two channels USB osc
 
 In the following pictures, channel 1 (yellow) was always connected to the S.Port pin of the FrSky R-XSR receiver. It corresponds to pin 13 of the MAX232N. Channel 2 was connected to the Pixhawk serial4 pins. It will show voltage on pins 12 of the MAX232N (connected to serial4 RX pin of the Pixhawk) or 11 of the MAX232N (connected to serial4 TX pin of the Pixhawk).
 
+> Please note that I never had the intention to do logic analysis of the transmission, I just wanted to know what were the electrical levels and make sure there was proper communication between the involved components.
+
 # Before powering-up the Pixhawk
 
 As you can see, the R-XSR is already polling to check if there are sensors connected to the bus.
