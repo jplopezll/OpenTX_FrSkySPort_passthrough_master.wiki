@@ -46,7 +46,7 @@ A bit more.
 
 ![Img08](https://github.com/jplopezll/OpenTX_FrSkySPort_passthrough_0.0.1-dev/raw/master/images/passthrough_prot_poll_and_answer004.png)
 
-OK, here we are. You will see a squere ripple on the top part. This is caused by the MAX232N internal timing. Even if it looks ugly, as the peak to valley voltage of the ripple is small, it is not a problem for the FrSky receiver. I was having perfect reception in my Taranis X9D+.
+OK, here we are. You will see a square ripple on the top part. This is caused by the MAX232N internal timing. Even if it looks ugly, as the peak to valley voltage of the ripple is small, it is not a problem for the FrSky receiver. I was having perfect reception in my Taranis X9D+.
 
 ![Img09](https://github.com/jplopezll/OpenTX_FrSkySPort_passthrough_0.0.1-dev/raw/master/images/passthrough_prot_poll_and_answer005.png)
 
