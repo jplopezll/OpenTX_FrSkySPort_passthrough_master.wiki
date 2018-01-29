@@ -26,7 +26,7 @@ This is the wiring diagram I have used, you can see the location of the diode yo
 I tested the circuit using an oscilloscope to ensure I was getting the right signal levels and that the timing was correct. Remember that S.Port uses a polling protocol, this means that the FrSky receiver 'rules' and the Pixhawk will not start sending data until it receives the 'tell me your sensors' command from the receiver.
 
 # Setting up the Taranis
-This is not tutorial about telemetry scripts. If you do not know what I mean here, please read any tutorial on how to setup your radio.
+This is not a tutorial about telemetry scripts. If you do not know what I mean here, please read any tutorial on how to setup your radio.
 
 You have to:
 
